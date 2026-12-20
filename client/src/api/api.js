@@ -1,5 +1,6 @@
 // Base URL of the backend API
-const API_BASE = 'http://localhost:5001';
+const API_BASE =
+  import.meta.env.VITE_API_BASE_URL || 'http://localhost:5001';
 
 // Shared fetch helper: throws on non-2xx, returns parsed JSON otherwise
 async function apiFetch({ url, method = 'GET', body }) {
