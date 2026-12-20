@@ -276,5 +276,10 @@ https://github.com/KowsikaMuralikrishnan/bug-test-tracker
 ## Live Demo
 
 Frontend: https://bug-test-tracker.vercel.app
+## Live Demo
 
-Backend API: https://bug-test-tracker-api.onrender.com
+Frontend: https://bug-test-tracker.vercel.app
+
+Backend API:
+- Test Cases: https://bug-test-tracker-api.onrender.com/api/test-cases
+- Bugs: https://bug-test-tracker-api.onrender.com/api/bugs
