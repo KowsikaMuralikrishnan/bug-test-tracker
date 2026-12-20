@@ -272,3 +272,9 @@ GitHub: https://github.com/KowsikaMuralikrishnan
 ## Repository
 
 https://github.com/KowsikaMuralikrishnan/bug-test-tracker
+
+## Live Demo
+
+Frontend: https://bug-test-tracker.vercel.app
+
+Backend API: https://bug-test-tracker-api.onrender.com
